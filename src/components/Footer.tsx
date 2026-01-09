@@ -15,7 +15,7 @@ export const Footer = () => {
             <img 
               src={logo} 
               alt="HMS Automotiva" 
-              className="h-16 mx-auto md:mx-0 mb-4 object-contain"
+              className="h-24 mx-auto md:mx-0 mb-4 object-contain"
             />
             <h3 className="font-display text-2xl text-foreground mb-2">
               HMS Automotiva

@@ -1,11 +1,6 @@
-import { MapPin, Clock, Users, Wrench, Shield } from "lucide-react";
+import { Clock, Users, Wrench, Shield } from "lucide-react";
 
 const reasons = [
-  {
-    icon: MapPin,
-    title: "Localização privilegiada",
-    description: "Oficina localizada em Vargem Grande, de fácil acesso"
-  },
   {
     icon: Clock,
     title: "Atendimento rápido",
@@ -41,13 +36,11 @@ export const WhyChooseUsSection = () => {
         </div>
 
         {/* Reasons Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 max-w-5xl mx-auto">
-          {reasons.map((reason, index) => (
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8 max-w-5xl mx-auto">
+          {reasons.map((reason) => (
             <div 
               key={reason.title}
-              className={`bg-card rounded-xl p-6 md:p-8 border border-border hover:border-primary/50 transition-all duration-300 flex flex-col items-center text-center ${
-                index === 4 ? "md:col-span-2 lg:col-span-1 lg:col-start-2" : ""
-              }`}
+              className="bg-card rounded-xl p-6 md:p-8 border border-border hover:border-primary/50 transition-all duration-300 flex flex-col items-center text-center"
             >
               <div className="w-14 h-14 rounded-lg gradient-red flex items-center justify-center mb-4">
                 <reason.icon className="size-7 text-primary-foreground" />
