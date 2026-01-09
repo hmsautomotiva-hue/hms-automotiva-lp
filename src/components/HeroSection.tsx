@@ -29,7 +29,7 @@ export const HeroSection = () => {
           <img 
             src={logo} 
             alt="HMS Automotiva - Centro Automotivo" 
-            className="mx-auto h-32 md:h-40 lg:h-48 object-contain"
+            className="mx-auto h-40 md:h-52 lg:h-64 object-contain"
           />
         </div>
 
