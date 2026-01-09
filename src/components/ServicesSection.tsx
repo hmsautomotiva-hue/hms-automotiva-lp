@@ -15,18 +15,18 @@ import {
 } from "lucide-react";
 
 const services = [
-  { icon: Droplets, name: "Troca de óleo" },
-  { icon: Car, name: "Suspensão" },
-  { icon: Gauge, name: "Alinhamento e balanceamento" },
-  { icon: Disc, name: "Freios" },
-  { icon: Cpu, name: "Injeção eletrônica" },
-  { icon: Zap, name: "Elétrica automotiva" },
-  { icon: Wind, name: "Escapamento" },
-  { icon: Settings, name: "Motor e cabeçote" },
-  { icon: Paintbrush, name: "Lanternagem e pintura" },
-  { icon: Circle, name: "Pneus" },
-  { icon: Sun, name: "Insulfilm" },
-  { icon: ClipboardCheck, name: "Revisão preventiva e corretiva" },
+  { icon: Droplets, name: "TROCA DE ÓLEO" },
+  { icon: Car, name: "SUSPENSÃO" },
+  { icon: Gauge, name: "ALINHAMENTO E BALANCEAMENTO" },
+  { icon: Disc, name: "FREIOS" },
+  { icon: Cpu, name: "INJEÇÃO ELETRÔNICA" },
+  { icon: Zap, name: "ELÉTRICA AUTOMOTIVA" },
+  { icon: Wind, name: "ESCAPAMENTO" },
+  { icon: Settings, name: "MOTOR E CABEÇOTE" },
+  { icon: Paintbrush, name: "LANTERNAGEM E PINTURA" },
+  { icon: Circle, name: "PNEUS" },
+  { icon: Sun, name: "INSULFILM" },
+  { icon: ClipboardCheck, name: "REVISÃO PREVENTIVA E CORRETIVA" },
 ];
 
 export const ServicesSection = () => {

@@ -45,12 +45,12 @@ export const WhyChooseUsSection = () => {
           {reasons.map((reason, index) => (
             <div 
               key={reason.title}
-              className={`bg-card rounded-xl p-6 md:p-8 border border-border hover:border-primary/50 transition-all duration-300 ${
+              className={`bg-card rounded-xl p-6 md:p-8 border border-border hover:border-primary/50 transition-all duration-300 flex flex-col items-center text-center ${
                 index === 4 ? "md:col-span-2 lg:col-span-1 lg:col-start-2" : ""
               }`}
             >
-              <div className="w-12 h-12 rounded-lg gradient-red flex items-center justify-center mb-4">
-                <reason.icon className="size-6 text-primary-foreground" />
+              <div className="w-14 h-14 rounded-lg gradient-red flex items-center justify-center mb-4">
+                <reason.icon className="size-7 text-primary-foreground" />
               </div>
               <h3 className="font-display text-xl md:text-2xl text-foreground mb-2">
                 {reason.title}

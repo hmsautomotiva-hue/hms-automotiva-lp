@@ -1,4 +1,4 @@
-import fachada from "@/assets/fachada.png";
+import fachada from "@/assets/fachada.jpg";
 
 export const FacadeSection = () => {
   return (
