@@ -24,12 +24,12 @@ export const HeroSection = () => {
       />
 
       <div className="container relative z-10 text-center px-4 py-12">
-        {/* Logo */}
-        <div className="mb-8 animate-fade-in" style={{ animationDelay: "0.1s" }}>
+        {/* Logo - Compact bar style */}
+        <div className="mb-6 animate-fade-in" style={{ animationDelay: "0.1s" }}>
           <img 
             src={logo} 
             alt="HMS Automotiva - Centro Automotivo" 
-            className="mx-auto h-40 md:h-52 lg:h-64 object-contain"
+            className="mx-auto h-16 md:h-20 object-contain"
           />
         </div>
 
