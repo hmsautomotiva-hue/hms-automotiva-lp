@@ -1,6 +1,5 @@
 import { MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logo from "@/assets/logo.png";
 import fachada from "@/assets/fachada.jpg";
 
 const WHATSAPP_NUMBER = "5521992344973";
@@ -25,14 +24,6 @@ export const HeroSection = () => {
       <div className="absolute inset-0 bg-background/80" />
 
       <div className="container relative z-10 text-center px-4 py-12">
-        {/* Logo - Compact bar style */}
-        <div className="mb-6 animate-fade-in" style={{ animationDelay: "0.1s" }}>
-          <img 
-            src={logo} 
-            alt="HMS Automotiva - Centro Automotivo" 
-            className="mx-auto h-16 md:h-20 object-contain"
-          />
-        </div>
 
         {/* Headline */}
         <h1 

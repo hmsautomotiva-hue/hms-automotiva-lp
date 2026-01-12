@@ -1,3 +1,4 @@
+import { Header } from "@/components/Header";
 import { HeroSection } from "@/components/HeroSection";
 import { ServicesSection } from "@/components/ServicesSection";
 import { WhyChooseUsSection } from "@/components/WhyChooseUsSection";
@@ -10,6 +11,7 @@ import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 const Index = () => {
   return (
     <main className="min-h-screen">
+      <Header />
       <HeroSection />
       <WhyChooseUsSection />
       <ServicesSection />
