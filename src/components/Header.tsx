@@ -7,7 +7,7 @@ export const Header = () => {
         <img 
           src={logo} 
           alt="HMS Automotiva - Centro Automotivo" 
-          className="h-12 md:h-14 object-contain"
+          className="h-20 md:h-24 object-contain"
         />
       </div>
     </header>
