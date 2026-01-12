@@ -14,7 +14,7 @@ export const HeroSection = () => {
   return (
     <section 
       id="hero" 
-      className="relative min-h-[90vh] flex items-center justify-center overflow-hidden"
+      className="relative min-h-[70vh] flex items-center justify-center overflow-hidden"
       style={{
         backgroundImage: `url(${fachada})`,
         backgroundSize: 'cover',
@@ -66,13 +66,6 @@ export const HeroSection = () => {
             <MessageCircle className="size-6" />
             Chamar no WhatsApp
           </Button>
-        </div>
-      </div>
-
-      {/* Scroll indicator */}
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce z-10">
-        <div className="w-6 h-10 border-2 border-muted-foreground rounded-full flex justify-center">
-          <div className="w-1 h-3 bg-muted-foreground rounded-full mt-2" />
         </div>
       </div>
     </section>
