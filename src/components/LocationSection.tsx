@@ -1,4 +1,4 @@
-import { MapPin, Navigation, ExternalLink } from "lucide-react";
+import { MapPin, Navigation, Car } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const ADDRESS = "Estrada dos Bandeirantes, 27633 – Vargem Grande – RJ";
