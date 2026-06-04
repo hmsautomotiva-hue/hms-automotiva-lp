@@ -62,6 +62,10 @@ export default {
           bg: "hsl(var(--light-bg))",
           foreground: "hsl(var(--light-foreground))",
         },
+        waze: {
+          DEFAULT: "hsl(var(--waze))",
+          foreground: "hsl(var(--waze-foreground))",
+        },
       },
       borderRadius: {
         lg: "var(--radius)",
