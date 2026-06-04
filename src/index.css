@@ -50,6 +50,10 @@
     /* Light section */
     --light-bg: 0 0% 96%;
     --light-foreground: 0 0% 10%;
+
+    /* Waze dark blue */
+    --waze: 216 62% 27%;
+    --waze-foreground: 0 0% 100%;
   }
 }
 

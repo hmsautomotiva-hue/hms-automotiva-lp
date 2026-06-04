@@ -18,6 +18,7 @@ const buttonVariants = cva(
         whatsapp: "bg-whatsapp text-whatsapp-foreground hover:bg-whatsapp/90 hover:scale-105 animate-pulse-glow font-bold shadow-lg",
         hero: "gradient-red text-primary-foreground hover:scale-105 shadow-xl font-bold uppercase tracking-wider",
         cta: "bg-primary text-primary-foreground hover:bg-primary/90 hover:scale-105 font-bold uppercase tracking-wide shadow-lg",
+        waze: "bg-waze text-waze-foreground hover:bg-waze/90 hover:scale-105 font-bold uppercase tracking-wide shadow-lg",
       },
       size: {
         default: "h-10 px-4 py-2",
