@@ -2,7 +2,7 @@ import { MessageCircle, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const WHATSAPP_NUMBER = "5521992344973";
-const WHATSAPP_MESSAGE = encodeURIComponent("Olá! Preciso de ajuda com meu carro. Podem me atender?");
+const WHATSAPP_MESSAGE = encodeURIComponent("Olá! Vim pelo site e gostaria de um orçamento.");
 
 export const FinalCtaSection = () => {
   const handleWhatsAppClick = () => {
