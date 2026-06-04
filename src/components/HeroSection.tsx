@@ -39,7 +39,7 @@ export const HeroSection = () => {
           className="text-lg md:text-xl lg:text-2xl text-muted-foreground mb-8 animate-fade-in"
           style={{ animationDelay: "0.3s" }}
         >
-          Atendimento rápido • Nacionais e Importados
+          Mecânica completa em Vargem Grande. Nacionais e importados.
         </p>
 
         {/* CTA Button */}

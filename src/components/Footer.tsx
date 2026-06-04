@@ -1,4 +1,4 @@
-import { MapPin, Phone, MessageCircle } from "lucide-react";
+import { MapPin, MessageCircle } from "lucide-react";
 import logo from "@/assets/logo.png";
 
 const WHATSAPP_NUMBER = "5521992344973";
@@ -38,13 +38,6 @@ export const Footer = () => {
                 className="flex items-center justify-center md:justify-start gap-2 text-muted-foreground hover:text-whatsapp transition-colors"
               >
                 <MessageCircle className="size-4" />
-                (21) 99234-4973
-              </a>
-              <a 
-                href="tel:+5521992344973"
-                className="flex items-center justify-center md:justify-start gap-2 text-muted-foreground hover:text-primary transition-colors"
-              >
-                <Phone className="size-4" />
                 (21) 99234-4973
               </a>
             </div>

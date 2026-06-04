@@ -3,23 +3,23 @@ import { Clock, Users, Wrench, Shield } from "lucide-react";
 const reasons = [
   {
     icon: Clock,
-    title: "Atendimento rápido",
-    description: "Agilidade no diagnóstico e execução dos serviços"
+    title: "Diagnóstico no mesmo dia",
+    description: "Sem enrolação."
   },
   {
     icon: Users,
-    title: "Profissionais experientes",
-    description: "Equipe qualificada e em constante atualização"
+    title: "Mais de 10 anos de experiência",
+    description: "Atendendo nacionais e importados em Vargem Grande."
   },
   {
     icon: Wrench,
-    title: "Serviços completos",
-    description: "Tudo o que seu carro precisa em um só lugar"
+    title: "Do óleo ao motor",
+    description: "Resolvemos tudo em um só lugar."
   },
   {
     icon: Shield,
-    title: "Transparência e confiança",
-    description: "Orçamento detalhado e sem surpresas"
+    title: "Orçamento antes de começar",
+    description: "Sem surpresa no final."
   }
 ];
 
