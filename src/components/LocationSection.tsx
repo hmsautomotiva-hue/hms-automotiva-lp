@@ -1,4 +1,4 @@
-import { MapPin, Navigation, ExternalLink } from "lucide-react";
+import { MapPin, Navigation, Car } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const ADDRESS = "Estrada dos Bandeirantes, 27633 – Vargem Grande – RJ";
@@ -37,26 +37,26 @@ export const LocationSection = () => {
           </div>
 
           {/* CTA Buttons */}
-          <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <div className="mt-8 flex items-center justify-center gap-4">
             <Button 
               variant="cta" 
-              size="lg"
+              size="icon"
               onClick={() => window.open(GOOGLE_MAPS_URL, "_blank")}
               id="maps-route-cta"
-              className="gap-2"
+              aria-label="Ver rota no Google Maps"
+              className="size-14 rounded-full"
             >
-              <Navigation className="size-5" />
-              Ver rota no Google Maps
+              <Navigation className="size-6" />
             </Button>
             <Button 
               variant="waze" 
-              size="lg"
+              size="icon"
               onClick={() => window.open("https://waze.com/ul?ll=-23.01375,-43.46125&navigate=yes", "_blank")}
               id="waze-route-cta"
-              className="gap-2"
+              aria-label="Abrir no Waze"
+              className="size-14 rounded-full"
             >
-              <ExternalLink className="size-5" />
-              Abrir no Waze
+              <Car className="size-6" />
             </Button>
           </div>
         </div>
