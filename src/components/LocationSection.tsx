@@ -36,8 +36,8 @@ export const LocationSection = () => {
             />
           </div>
 
-          {/* CTA Button */}
-          <div className="mt-8 text-center">
+          {/* CTA Buttons */}
+          <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button 
               variant="cta" 
               size="lg"
@@ -47,6 +47,16 @@ export const LocationSection = () => {
             >
               <Navigation className="size-5" />
               Ver rota no Google Maps
+            </Button>
+            <Button 
+              variant="waze" 
+              size="lg"
+              onClick={() => window.open("https://waze.com/ul?ll=-23.01375,-43.46125&navigate=yes", "_blank")}
+              id="waze-route-cta"
+              className="gap-2"
+            >
+              <ExternalLink className="size-5" />
+              Abrir no Waze
             </Button>
           </div>
         </div>
