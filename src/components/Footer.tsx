@@ -1,5 +1,5 @@
 import { MapPin, MessageCircle } from "lucide-react";
-import logo from "@/assets/logo.png";
+import logo from "@/assets/hms-logo.png.asset.json";
 
 const WHATSAPP_NUMBER = "5521992344973";
 
@@ -12,9 +12,9 @@ export const Footer = () => {
         <div className="grid md:grid-cols-3 gap-8 mb-8">
           {/* Logo & Name */}
           <div className="text-center md:text-left">
-            <img 
-              src={logo} 
-              alt="HMS Automotiva" 
+            <img
+              src={logo.url}
+              alt="HMS Automotiva"
               className="h-24 mx-auto md:mx-0 mb-4 object-contain"
             />
             <h3 className="font-display text-2xl text-foreground mb-2">

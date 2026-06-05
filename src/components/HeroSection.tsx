@@ -1,6 +1,6 @@
 import { MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import fachada from "@/assets/fachada.jpg";
+import fachada from "@/assets/oficina-fachada.jpg.asset.json";
 
 const WHATSAPP_NUMBER = "5521992344973";
 const WHATSAPP_MESSAGE = encodeURIComponent("Olá! Vim pelo site e gostaria de um orçamento.");
@@ -15,7 +15,7 @@ export const HeroSection = () => {
       id="hero" 
       className="relative min-h-[70vh] flex items-center justify-center overflow-hidden"
       style={{
-        backgroundImage: `url(${fachada})`,
+        backgroundImage: `url(${fachada.url})`,
         backgroundSize: 'cover',
         backgroundPosition: 'center',
       }}
