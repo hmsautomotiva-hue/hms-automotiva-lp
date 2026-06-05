@@ -1,8 +1,10 @@
-import { MapPin, Navigation, Car } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { MapPin } from "lucide-react";
+import gmapsLogo from "@/assets/gmaps-logo.png.asset.json";
+import wazeLogo from "@/assets/waze-logo.png.asset.json";
 
 const ADDRESS = "Estrada dos Bandeirantes, 27633 – Vargem Grande – RJ";
-const GOOGLE_MAPS_URL = "https://www.google.com/maps/search/?api=1&query=Estrada+dos+Bandeirantes+27633+Vargem+Grande+Rio+de+Janeiro+RJ+Brasil";
+const GOOGLE_MAPS_URL = "https://maps.app.goo.gl/E49VWyqWnkGc4oBQA";
+const WAZE_URL = "https://waze.com/ul?ll=-23.01375,-43.46125&navigate=yes";
 const MAPS_EMBED_URL = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3673.7!2d-43.425!3d-22.98!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9bd8284c7f1d89%3A0x8a1234567890abcd!2sEstrada%20dos%20Bandeirantes%2C%2027633%20-%20Vargem%20Grande%2C%20Rio%20de%20Janeiro%20-%20RJ!5e0!3m2!1spt-BR!2sbr!4v1704067200000!5m2!1spt-BR!2sbr";
 
 export const LocationSection = () => {
@@ -37,27 +39,29 @@ export const LocationSection = () => {
           </div>
 
           {/* CTA Buttons */}
-          <div className="mt-8 flex items-center justify-center gap-4">
-            <Button 
-              variant="cta" 
-              size="icon"
-              onClick={() => window.open(GOOGLE_MAPS_URL, "_blank")}
+          <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+            <a
+              href={GOOGLE_MAPS_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               id="maps-route-cta"
-              aria-label="Ver rota no Google Maps"
-              className="size-14 rounded-full"
+              className="flex items-center gap-3 bg-background text-foreground border-2 rounded-xl px-6 py-3 font-semibold hover:scale-105 transition-transform shadow-lg min-w-[220px] justify-center"
+              style={{ borderColor: "#4285F4" }}
             >
-              <Navigation className="size-6" />
-            </Button>
-            <Button 
-              variant="waze" 
-              size="icon"
-              onClick={() => window.open("https://waze.com/ul?ll=-23.01375,-43.46125&navigate=yes", "_blank")}
+              <img src={gmapsLogo.url} alt="Google Maps" className="h-7 w-auto" />
+              Ver no Google Maps
+            </a>
+            <a
+              href={WAZE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               id="waze-route-cta"
-              aria-label="Abrir no Waze"
-              className="size-14 rounded-full"
+              className="flex items-center gap-3 bg-background text-foreground border-2 rounded-xl px-6 py-3 font-semibold hover:scale-105 transition-transform shadow-lg min-w-[220px] justify-center"
+              style={{ borderColor: "#33CCFF" }}
             >
-              <Car className="size-6" />
-            </Button>
+              <img src={wazeLogo.url} alt="Waze" className="h-7 w-auto" />
+              Ver no Waze
+            </a>
           </div>
         </div>
       </div>
