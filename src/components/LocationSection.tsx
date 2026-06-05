@@ -1,6 +1,6 @@
 import { MapPin } from "lucide-react";
-import gmapsLogo from "@/assets/gmaps-logo.png.asset.json";
-import wazeLogo from "@/assets/waze-logo.png.asset.json";
+import gmapsLogo from "@/assets/gmaps-logo-transparent.png.asset.json";
+import wazeLogo from "@/assets/waze-logo-transparent.png.asset.json";
 
 const ADDRESS = "Estrada dos Bandeirantes, 27633 – Vargem Grande – RJ";
 const GOOGLE_MAPS_URL = "https://maps.app.goo.gl/E49VWyqWnkGc4oBQA";
