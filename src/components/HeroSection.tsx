@@ -1,6 +1,6 @@
 import { MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import fachada from "@/assets/oficina-fachada.jpg.asset.json";
+import fachada from "@/assets/hero-fachada.png.asset.json";
 
 const WHATSAPP_NUMBER = "5521992344973";
 const WHATSAPP_MESSAGE = encodeURIComponent("Olá! Vim pelo site e gostaria de um orçamento.");
