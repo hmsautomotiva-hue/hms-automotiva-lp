@@ -9,7 +9,7 @@ import {
 
 export const Footer = () => {
   return (
-    <footer className="bg-background border-t border-border py-12">
+    <footer className="bg-white text-black border-t border-border py-12">
       <div className="container px-6">
         <div className="grid md:grid-cols-3 gap-8 items-start">
           <div className="flex justify-center md:justify-start">
