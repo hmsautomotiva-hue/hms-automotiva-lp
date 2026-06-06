@@ -17,8 +17,8 @@ export const Footer = () => {
           </div>
 
           <div className="text-center md:text-left">
-            <h4 className="font-display text-lg text-foreground mb-3 tracking-wider">ENDEREÇO</h4>
-            <p className="text-sm text-muted-foreground leading-relaxed">
+            <h4 className="font-display text-lg text-black mb-3 tracking-wider">ENDEREÇO</h4>
+            <p className="text-sm text-neutral-700 leading-relaxed">
               Estrada dos Bandeirantes 27.633 -<br />
               Vargem Grande Rio de Janeiro, RJ,<br />
               22785-276
@@ -26,13 +26,13 @@ export const Footer = () => {
           </div>
 
           <div className="text-center md:text-left">
-            <h4 className="font-display text-lg text-foreground mb-3 tracking-wider">CONTATO</h4>
+            <h4 className="font-display text-lg text-black mb-3 tracking-wider">CONTATO</h4>
             <div className="space-y-2">
               <a
                 href={INSTAGRAM_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-center md:justify-start gap-2 text-muted-foreground hover:text-primary transition-colors text-sm"
+                className="flex items-center justify-center md:justify-start gap-2 text-neutral-700 hover:text-primary transition-colors text-sm"
               >
                 <Instagram className="size-4" />
                 {INSTAGRAM_LABEL}
@@ -41,7 +41,7 @@ export const Footer = () => {
                 href={WHATSAPP_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-center md:justify-start gap-2 text-muted-foreground hover:text-whatsapp transition-colors text-sm"
+                className="flex items-center justify-center md:justify-start gap-2 text-neutral-700 hover:text-whatsapp transition-colors text-sm"
               >
                 <MessageCircle className="size-4" />
                 {WHATSAPP_LABEL}
