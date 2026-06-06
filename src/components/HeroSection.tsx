@@ -1,63 +1,48 @@
-import { MessageCircle } from "lucide-react";
-import { Button } from "@/components/ui/button";
-import fachada from "@/assets/hero-fachada.png.asset.json";
-
-const WHATSAPP_NUMBER = "5521992344973";
-const WHATSAPP_MESSAGE = encodeURIComponent("Olá! Vim pelo site e gostaria de um orçamento.");
+import fachada from "@/assets/oficina-fachada.jpg.asset.json";
+import ford from "@/assets/oficina-ford.jpg.asset.json";
+import interior from "@/assets/oficina-interior.jpg.asset.json";
 
 export const HeroSection = () => {
-  const handleWhatsAppClick = () => {
-    window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${WHATSAPP_MESSAGE}`, "_blank");
-  };
+  const images = [fachada.url, ford.url, interior.url];
 
   return (
-    <section 
-      id="hero" 
-      className="relative min-h-[70vh] flex items-center justify-center overflow-hidden"
-      style={{
-        backgroundImage: `url(${fachada.url})`,
-        backgroundSize: 'cover',
-        backgroundPosition: 'center',
-      }}
-    >
-      {/* Dark overlay for text readability */}
-      <div className="absolute inset-0 bg-background/80" />
+    <section id="hero" className="relative w-full bg-black">
+      {/* 3-photo grayscale grid */}
+      <div className="grid grid-cols-3 w-full h-[55vh] md:h-[75vh]">
+        {images.map((src, i) => (
+          <div key={i} className="relative overflow-hidden">
+            <img
+              src={src}
+              alt=""
+              className="w-full h-full object-cover grayscale"
+            />
+            <div className="absolute inset-0 bg-black/40" />
+          </div>
+        ))}
+      </div>
 
-      <div className="container relative z-10 text-center px-4 py-12">
-
-        {/* Headline */}
-        <h1 
-          className="font-display text-4xl md:text-6xl lg:text-7xl text-foreground mb-4 animate-fade-in"
-          style={{ animationDelay: "0.2s" }}
+      {/* Arched text overlay */}
+      <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-4 pointer-events-none">
+        <p
+          className="font-display text-white text-xl md:text-4xl tracking-wide mb-2 md:mb-4"
+          style={{ fontFamily: "'Bebas Neue', sans-serif", letterSpacing: "0.1em" }}
         >
-          Oficina Mecânica em{" "}
-          <span className="text-gradient">Vargem Grande</span>
-        </h1>
-
-        {/* Subheadline */}
-        <p 
-          className="text-lg md:text-xl lg:text-2xl text-muted-foreground mb-8 animate-fade-in"
-          style={{ animationDelay: "0.3s" }}
-        >
-          Mecânica completa em Vargem Grande. Nacionais e importados.
+          oficina em
         </p>
-
-        {/* CTA Button */}
-        <div 
-          className="animate-fade-in"
-          style={{ animationDelay: "0.4s" }}
+        <svg
+          viewBox="0 0 600 140"
+          className="w-[90%] max-w-3xl"
+          aria-label="Vargem Grande"
         >
-          <Button 
-            variant="whatsapp" 
-            size="xl"
-            onClick={handleWhatsAppClick}
-            id="hero-whatsapp-cta"
-            className="gap-3"
-          >
-            <MessageCircle className="size-6" />
-            Chamar no WhatsApp
-          </Button>
-        </div>
+          <defs>
+            <path id="arc" d="M 40 110 Q 300 -20 560 110" fill="transparent" />
+          </defs>
+          <text fill="#ffffff" style={{ fontFamily: "'Bebas Neue', sans-serif", letterSpacing: "0.18em" }} fontSize="56">
+            <textPath href="#arc" startOffset="50%" textAnchor="middle">
+              VARGEM GRANDE
+            </textPath>
+          </text>
+        </svg>
       </div>
     </section>
   );
