@@ -1,5 +1,5 @@
 import { MessageCircle } from "lucide-react";
-import bg from "@/assets/oficina-interior.jpg.asset.json";
+import bg from "@/assets/oficina-bg.png.asset.json";
 import { WHATSAPP_URL } from "@/lib/links";
 
 export const FinalCtaSection = () => {
