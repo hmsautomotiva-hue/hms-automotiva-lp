@@ -1,6 +1,6 @@
 import { MessageCircle } from "lucide-react";
 import { WHATSAPP_URL } from "@/lib/links";
-import photo from "@/assets/oficina-jeep.png.asset.json";
+import photo from "@/assets/sobre-mecanico.png.asset.json";
 
 export const AboutSection = () => {
   return (

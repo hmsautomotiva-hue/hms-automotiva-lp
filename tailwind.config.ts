@@ -17,8 +17,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        sans: ["Poppins", "sans-serif"],
-        display: ["Bebas Neue", "sans-serif"],
+        sans: ["Inter", "sans-serif"],
+        display: ["'Libre Franklin'", "sans-serif"],
       },
       colors: {
         border: "hsl(var(--border))",
