@@ -1,56 +1,24 @@
-import { Clock, Users, Wrench, Shield } from "lucide-react";
+import { CheckCircle2 } from "lucide-react";
 
 const reasons = [
-  {
-    icon: Clock,
-    title: "Diagnóstico no mesmo dia",
-    description: "Sem enrolação."
-  },
-  {
-    icon: Users,
-    title: "Mais de 10 anos de experiência",
-    description: "Atendendo nacionais e importados em Vargem Grande."
-  },
-  {
-    icon: Wrench,
-    title: "Do óleo ao motor",
-    description: "Resolvemos tudo em um só lugar."
-  },
-  {
-    icon: Shield,
-    title: "Orçamento antes de começar",
-    description: "Sem surpresa no final."
-  }
+  { title: "DIAGNÓSTICO RÁPIDO", description: "Identificamos o problema no mesmo dia. Sem enrolação." },
+  { title: "TRANSPARÊNCIA", description: "Orçamento antes de começar. Você aprova antes de a gente mexer." },
+  { title: "PREÇO JUSTO", description: "Serviço de qualidade sem cobrar além do necessário." },
 ];
 
 export const WhyChooseUsSection = () => {
   return (
-    <section id="diferenciais" className="py-16 md:py-24 section-dark">
-      <div className="container px-4">
-        {/* Section Header */}
-        <div className="text-center mb-12">
-          <h2 className="font-display text-4xl md:text-5xl lg:text-6xl text-foreground mb-4">
-            Por que escolher a{" "}
-            <span className="text-gradient">HMS?</span>
-          </h2>
-        </div>
-
-        {/* Reasons Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8 max-w-5xl mx-auto">
-          {reasons.map((reason) => (
-            <div 
-              key={reason.title}
-              className="bg-card rounded-xl p-6 md:p-8 border border-border hover:border-primary/50 transition-all duration-300 flex flex-col items-center text-center"
-            >
-              <div className="w-14 h-14 rounded-lg gradient-red flex items-center justify-center mb-4">
-                <reason.icon className="size-7 text-primary-foreground" />
-              </div>
-              <h3 className="font-display text-xl md:text-2xl text-foreground mb-2">
-                {reason.title}
-              </h3>
-              <p className="text-muted-foreground">
-                {reason.description}
-              </p>
+    <section id="diferenciais" className="bg-primary text-primary-foreground py-16 md:py-24">
+      <div className="container px-6">
+        <h2 className="font-display text-4xl md:text-6xl text-center mb-12 md:mb-16">
+          Por que escolher a HMS?
+        </h2>
+        <div className="grid md:grid-cols-3 gap-10 md:gap-8 max-w-5xl mx-auto">
+          {reasons.map((r) => (
+            <div key={r.title} className="text-center md:text-left">
+              <CheckCircle2 className="size-12 md:size-14 mb-4 mx-auto md:mx-0 text-black" strokeWidth={2.5} />
+              <h3 className="font-display text-xl md:text-2xl mb-2 tracking-wide">{r.title}</h3>
+              <p className="text-sm md:text-base text-white/90 max-w-xs mx-auto md:mx-0">{r.description}</p>
             </div>
           ))}
         </div>

@@ -1,74 +1,51 @@
-import { 
-  Droplets, 
-  Car, 
-  Gauge, 
-  Disc, 
-  Cpu, 
-  Zap, 
-  Wind, 
-  Settings, 
-  Paintbrush, 
-  Circle, 
-  Sun, 
-  ClipboardCheck,
-  Wrench
-} from "lucide-react";
+import { MessageCircle } from "lucide-react";
+import { WHATSAPP_URL } from "@/lib/links";
+import video from "@/assets/oficina-video.mp4.asset.json";
 
 const services = [
-  { icon: Droplets, name: "TROCA DE ÓLEO" },
-  { icon: Car, name: "SUSPENSÃO" },
-  { icon: Gauge, name: "ALINHAMENTO E BALANCEAMENTO" },
-  { icon: Disc, name: "FREIOS" },
-  { icon: Cpu, name: "INJEÇÃO ELETRÔNICA" },
-  { icon: Zap, name: "ELÉTRICA AUTOMOTIVA" },
-  { icon: Wind, name: "ESCAPAMENTO" },
-  { icon: Settings, name: "MOTOR E CABEÇOTE" },
-  { icon: Paintbrush, name: "LANTERNAGEM E PINTURA" },
-  { icon: Circle, name: "PNEUS" },
-  { icon: Sun, name: "INSULFILM" },
-  { icon: ClipboardCheck, name: "REVISÃO PREVENTIVA E CORRETIVA" },
+  "Alinhamento e balanceamento",
+  "Elétrica automotiva",
+  "Escapamento",
+  "Freios e pastilhas",
+  "Injeção eletrônica",
+  "Insulfilm",
+  "Motor e cabeçote",
+  "Pintura e lanternagem",
+  "Pneus",
+  "Suspensão",
+  "Troca de óleo",
 ];
 
 export const ServicesSection = () => {
   return (
-    <section id="servicos" className="py-16 md:py-24 section-light">
-      <div className="container px-4">
-        {/* Section Header */}
-        <div className="text-center mb-12">
-          <h2 className="font-display text-4xl md:text-5xl lg:text-6xl text-light-foreground mb-4">
-            Nossos Serviços
-          </h2>
-          <p className="text-lg text-light-foreground/70 max-w-2xl mx-auto">
-            Atendemos veículos nacionais e importados com qualidade e garantia
-          </p>
+    <section id="servicos" className="bg-white text-black">
+      <div className="grid md:grid-cols-2">
+        <div className="relative min-h-[260px] md:min-h-[560px] bg-black">
+          <video
+            src={video.url}
+            autoPlay
+            muted
+            loop
+            playsInline
+            className="absolute inset-0 w-full h-full object-cover"
+          />
         </div>
-
-        {/* Services Grid */}
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
-          {services.map((service, index) => (
-            <div 
-              key={service.name}
-              className="bg-background rounded-xl p-6 text-center hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl group"
-              style={{ animationDelay: `${index * 0.05}s` }}
-            >
-              <div className="w-14 h-14 mx-auto mb-4 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
-                <service.icon className="size-7 text-primary" />
-              </div>
-              <h3 className="font-semibold text-foreground text-sm md:text-base">
-                {service.name}
-              </h3>
-            </div>
-          ))}
-        </div>
-
-        {/* Badge */}
-        <div className="mt-12 flex justify-center">
-          <div className="inline-flex items-center gap-3 bg-background rounded-full px-6 py-3 shadow-lg">
-            <Wrench className="size-5 text-primary" />
-            <span className="font-semibold text-foreground">
-              Nacionais e Importados
-            </span>
-          </div>
+        <div className="px-6 py-12 md:px-16 md:py-24 flex flex-col justify-center">
+          <h2 className="font-display text-4xl md:text-6xl mb-8 text-primary">Nossos Serviços</h2>
+          <ul className="list-disc pl-5 space-y-2 text-base md:text-lg mb-8">
+            {services.map((s) => (
+              <li key={s}>{s}</li>
+            ))}
+          </ul>
+          <a
+            href={WHATSAPP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-3 bg-primary text-primary-foreground font-bold uppercase tracking-wider px-6 py-3 rounded-md w-fit hover:scale-105 transition-transform"
+          >
+            <MessageCircle className="size-5" />
+            WhatsApp
+          </a>
         </div>
       </div>
     </section>
