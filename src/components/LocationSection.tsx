@@ -32,7 +32,7 @@ export const LocationSection = () => {
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 bg-white text-black font-bold uppercase tracking-wider px-5 py-3 rounded-md hover:scale-105 transition-transform"
               >
-                <img src={wazeIcon.url} alt="" className="size-5 object-contain" />
+                <img src="/images/waze-icon.png" alt="" className="size-5 object-contain" />
                 Waze
               </a>
             </div>
