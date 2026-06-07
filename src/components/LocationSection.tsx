@@ -2,7 +2,7 @@ import { MapPin } from "lucide-react";
 import { GOOGLE_MAPS_URL, WAZE_URL } from "@/lib/links";
 
 const MAPS_EMBED_URL =
-  "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3675.8!2d-43.46125!3d-23.01375!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjM!5e0!3m2!1spt-BR!2sbr";
+  "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3675.8!2d-43.504806!3d-22.9916156!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9be7360a7cdf85%3A0xe6ebfa371d5694b3!2sHMS+PNEUS+E+RODAS!5e0!3m2!1spt-BR!2sbr!4v1620000000000";
 
 export const LocationSection = () => {
   return (
