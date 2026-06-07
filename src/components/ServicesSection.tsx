@@ -1,6 +1,5 @@
 import { MessageCircle } from "lucide-react";
 import { WHATSAPP_URL } from "@/lib/links";
-import video from "@/assets/oficina-video.mp4.asset.json";
 
 const services = [
   "Alinhamento e balanceamento",
@@ -22,7 +21,7 @@ export const ServicesSection = () => {
       <div className="grid md:grid-cols-2">
         <div className="relative min-h-[260px] md:min-h-[560px] bg-black">
           <video
-            src={video.url}
+            src="/images/oficina-video.mp4"
             autoPlay
             muted
             loop

@@ -1,17 +1,16 @@
 import { MessageCircle } from "lucide-react";
-import bg from "@/assets/oficina-bg.png.asset.json";
 import { WHATSAPP_URL } from "@/lib/links";
 
 export const FinalCtaSection = () => {
   return (
-    <section
-      id="cta-final"
-      className="relative py-20 md:py-28 text-center text-white"
-      style={{ backgroundImage: `url(${bg.url})`, backgroundSize: "cover", backgroundPosition: "center" }}
-    >
-      <div className="absolute inset-0 bg-black/75" />
-      <div className="relative z-10 container px-6">
-        <p className="text-lg md:text-2xl mb-8 max-w-xl mx-auto">
+    <section id="cta-final" className="bg-black">
+      <img
+        src="/images/oficina-bg.png"
+        alt="Oficina HMS Automotiva"
+        className="w-full h-auto block"
+      />
+      <div className="text-center py-10 px-6 bg-black text-white">
+        <p className="text-lg md:text-2xl mb-6 max-w-xl mx-auto">
           Problema no carro? A gente resolve. Fale agora pelo WhatsApp.
         </p>
         <a

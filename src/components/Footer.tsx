@@ -1,5 +1,5 @@
 import { MessageCircle, Instagram } from "lucide-react";
-import logo from "@/assets/hms-logo.png.asset.json";
+
 import {
   WHATSAPP_URL,
   INSTAGRAM_URL,
@@ -13,7 +13,7 @@ export const Footer = () => {
       <div className="container px-6">
         <div className="grid md:grid-cols-3 gap-8 items-start">
           <div className="flex justify-center md:justify-start">
-            <img src={logo.url} alt="HMS Automotiva" className="h-24 object-contain" />
+            <img src="/images/hms-logo.png" alt="HMS Automotiva" className="h-24 object-contain" />
           </div>
 
           <div className="text-center md:text-left">

@@ -1,6 +1,5 @@
 import { MessageCircle } from "lucide-react";
 import { WHATSAPP_URL } from "@/lib/links";
-import photo from "@/assets/sobre-mecanico.png.asset.json";
 
 export const AboutSection = () => {
   return (
@@ -25,7 +24,7 @@ export const AboutSection = () => {
           </a>
         </div>
         <div className="relative min-h-[280px] md:min-h-[500px]">
-          <img src={photo.url} alt="Mecânico HMS trabalhando" className="absolute inset-0 w-full h-full object-cover" />
+          <img src="/images/sobre-mecanico.png" alt="Mecânico HMS trabalhando" className="absolute inset-0 w-full h-full object-cover" />
         </div>
       </div>
     </section>
