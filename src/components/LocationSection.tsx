@@ -1,5 +1,4 @@
 import { MapPin } from "lucide-react";
-import wazeIcon from "@/assets/waze-icon.png.asset.json";
 import { GOOGLE_MAPS_URL, WAZE_URL } from "@/lib/links";
 
 const MAPS_EMBED_URL =
