@@ -8,14 +8,13 @@ export const FinalCtaSection = () => {
       rel="noopener noreferrer"
       id="cta-final"
       aria-label="Falar no WhatsApp"
-      className="block bg-black"
+      className="block w-full h-[180px] md:h-[260px]"
     >
       <img
         src="/images/oficina-bg.jpeg"
         alt="Oficina HMS Automotiva"
-        className="w-full h-auto block"
+        className="w-full h-full object-cover block"
       />
-      <div className="py-16 md:py-20" />
     </a>
   );
 };
