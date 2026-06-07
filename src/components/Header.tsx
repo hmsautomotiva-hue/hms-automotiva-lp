@@ -1,5 +1,4 @@
 import { MessageCircle, Instagram } from "lucide-react";
-import logo from "@/assets/hms-logo-new.png.asset.json";
 import { WHATSAPP_URL, INSTAGRAM_URL, WHATSAPP_LABEL, INSTAGRAM_LABEL } from "@/lib/links";
 
 export const Header = () => {
@@ -28,7 +27,7 @@ export const Header = () => {
             <span>{INSTAGRAM_LABEL}</span>
           </a>
         </div>
-        <img src={logo.url} alt="HMS Automotiva" className="h-7 md:h-10 object-contain" />
+        <img src="/images/hms-logo.png" alt="HMS Automotiva" className="h-7 md:h-10 object-contain" />
       </div>
     </header>
   );
