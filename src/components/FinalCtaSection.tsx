@@ -1,28 +1,21 @@
-import { MessageCircle } from "lucide-react";
 import { WHATSAPP_URL } from "@/lib/links";
 
 export const FinalCtaSection = () => {
   return (
-    <section id="cta-final" className="bg-black">
+    <a
+      href={WHATSAPP_URL}
+      target="_blank"
+      rel="noopener noreferrer"
+      id="cta-final"
+      aria-label="Falar no WhatsApp"
+      className="block bg-black"
+    >
       <img
         src="/images/oficina-bg.jpeg"
         alt="Oficina HMS Automotiva"
         className="w-full h-auto block"
       />
-      <div className="text-center py-10 px-6 bg-black text-white">
-        <p className="text-lg md:text-2xl mb-6 max-w-xl mx-auto">
-          Problema no carro? A gente resolve. Fale agora pelo WhatsApp.
-        </p>
-        <a
-          href={WHATSAPP_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex items-center gap-3 bg-primary text-primary-foreground font-bold uppercase tracking-wider px-8 py-4 rounded-md hover:scale-105 transition-transform"
-        >
-          <MessageCircle className="size-6" />
-          WhatsApp
-        </a>
-      </div>
-    </section>
+      <div className="py-16 md:py-20" />
+    </a>
   );
 };
