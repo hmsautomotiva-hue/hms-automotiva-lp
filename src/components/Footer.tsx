@@ -1,5 +1,5 @@
 import { MessageCircle, Instagram } from "lucide-react";
-import logo from "@/assets/hms-logo.png.asset.json";
+
 import {
   WHATSAPP_URL,
   INSTAGRAM_URL,
