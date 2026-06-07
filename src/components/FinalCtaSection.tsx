@@ -5,7 +5,7 @@ export const FinalCtaSection = () => {
   return (
     <section id="cta-final" className="bg-black">
       <img
-        src="/images/oficina-bg.png"
+        src="/images/oficina-bg.jpeg"
         alt="Oficina HMS Automotiva"
         className="w-full h-auto block"
       />
