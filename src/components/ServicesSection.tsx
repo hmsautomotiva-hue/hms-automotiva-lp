@@ -1,6 +1,5 @@
 import { MessageCircle } from "lucide-react";
 import { WHATSAPP_URL } from "@/lib/links";
-import video from "@/assets/oficina-video.mp4.asset.json";
 
 const services = [
   "Alinhamento e balanceamento",
