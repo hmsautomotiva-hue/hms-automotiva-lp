@@ -13,14 +13,14 @@ export const Footer = () => {
       <img
         src="/images/oficina-bg.jpeg"
         alt=""
-        className="absolute inset-0 w-full h-full object-cover opacity-40"
+        className="absolute inset-0 w-full h-full object-cover"
       />
-      <div className="absolute inset-0 bg-black/60" />
       <div className="relative container px-6 py-12">
         <div className="grid md:grid-cols-3 gap-8 items-start">
           <div className="flex justify-center md:justify-start">
             <img src="/images/hms-logo-footer.png" alt="HMS Automotiva" className="h-24 object-contain" />
           </div>
+
 
           <div className="text-center md:text-left">
             <h4 className="font-display text-lg text-white mb-3 tracking-wider">ENDEREÇO</h4>
