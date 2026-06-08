@@ -14,7 +14,7 @@ export const WhyChooseUsSection = () => {
         <div className="grid md:grid-cols-3 gap-10 md:gap-8 max-w-5xl mx-auto">
           {reasons.map((r) => (
             <div key={r.title} className="text-center md:text-left">
-              <img src={r.icon} alt="" className="size-14 md:size-16 mb-4 mx-auto md:mx-0 object-contain" />
+              <img src={r.icon} alt="" className="size-14 md:size-16 mb-4 mx-auto md:mx-0 object-contain mix-blend-screen" />
               <h3 className="font-display text-xl md:text-2xl mb-2 tracking-wide">{r.title}</h3>
               <p className="text-sm md:text-base text-white/90 max-w-xs mx-auto md:mx-0">{r.description}</p>
             </div>
