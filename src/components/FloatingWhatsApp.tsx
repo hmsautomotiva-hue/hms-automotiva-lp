@@ -1,4 +1,4 @@
-import { MessageCircle } from "lucide-react";
+import { WhatsAppIcon } from "./WhatsAppIcon";
 import { WHATSAPP_URL } from "@/lib/links";
 
 export const FloatingWhatsApp = () => {
@@ -11,7 +11,7 @@ export const FloatingWhatsApp = () => {
       className="fixed bottom-20 right-6 z-50 w-16 h-16 rounded-full bg-whatsapp text-whatsapp-foreground shadow-lg hover:scale-110 transition-transform duration-300 flex items-center justify-center animate-pulse-glow"
       aria-label="Falar no WhatsApp"
     >
-      <MessageCircle className="size-8" />
+      <WhatsAppIcon className="size-8" />
     </a>
   );
 };

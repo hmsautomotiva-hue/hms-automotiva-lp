@@ -1,4 +1,5 @@
-import { MessageCircle, Instagram } from "lucide-react";
+import { Instagram } from "lucide-react";
+import { WhatsAppIcon } from "./WhatsAppIcon";
 
 import {
   WHATSAPP_URL,
@@ -43,7 +44,7 @@ export const Footer = () => {
                 rel="noopener noreferrer"
                 className="flex items-center justify-center md:justify-start gap-2 text-neutral-700 hover:text-whatsapp transition-colors text-sm"
               >
-                <MessageCircle className="size-4" />
+                <WhatsAppIcon className="size-4" />
                 {WHATSAPP_LABEL}
               </a>
             </div>

@@ -1,4 +1,4 @@
-import { MessageCircle } from "lucide-react";
+import { WhatsAppIcon } from "./WhatsAppIcon";
 import { WHATSAPP_URL } from "@/lib/links";
 
 export const AboutSection = () => {
@@ -19,7 +19,7 @@ export const AboutSection = () => {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-3 bg-primary text-primary-foreground font-bold uppercase tracking-wider px-6 py-3 rounded-md w-fit hover:scale-105 transition-transform"
           >
-            <MessageCircle className="size-5" />
+            <WhatsAppIcon className="size-5" />
             WhatsApp
           </a>
         </div>
