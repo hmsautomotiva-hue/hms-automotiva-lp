@@ -44,7 +44,8 @@ export const HeroSection = () => {
           <img
             src="/images/hms-logo.png"
             alt="HMS Automotiva"
-            className="h-7 md:h-10 object-contain drop-shadow"
+            className="h-9 md:h-12 object-contain"
+            style={{ mixBlendMode: "multiply", background: "transparent" }}
           />
         </div>
       </div>
