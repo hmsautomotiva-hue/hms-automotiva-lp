@@ -15,7 +15,7 @@ export const Footer = () => {
         alt="Fachada HMS Automotiva"
         className="block w-full h-auto object-contain"
       />
-      <div className="absolute bottom-0 left-0 right-0 bg-black/70">
+      <div className="absolute bottom-0 left-0 right-0">
         <div className="px-3 py-3 md:px-6 md:py-5">
           <div className="grid grid-cols-3 gap-2 md:gap-8 items-center">
             <div className="flex justify-center md:justify-start">
